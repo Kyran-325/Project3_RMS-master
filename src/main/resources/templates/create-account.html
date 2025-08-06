@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>RMS - Create Account</title>
+  <link rel="apple-touch-icon" sizes="76x76" href="../assets/img/apple-icon.png">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+
+  <!-- Fonts and icons -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet" />
+  <link href="../assets/css/nucleo-icons.css" rel="stylesheet" />
+  <link href="../assets/css/nucleo-svg.css" rel="stylesheet" />
+  <script src="https://kit.fontawesome.com/42d5adcbca.js" crossorigin="anonymous"></script>
+
+  <!-- CSS Files -->
+  <link id="pagestyle" href="../assets/css/soft-ui-dashboard.css?v=1.0.3" rel="stylesheet" />
+
+  <!-- BOOTSTRAP -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- MY STYLES -->
+  <style>
+    body, html {
+      height: 100%;
+      margin: 0;
+    }
+
+    .page-header {
+      background-color: rgba(0, 0, 255, 0.884);
+      background-blend-mode: multiply;
+      background-image: url('/images/background.jpg');
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .page-header .card {
+      background-color: rgba(255, 255, 255);
+      border-radius: 16px;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.51);
+      backdrop-filter: blur(7px);
+      -webkit-backdrop-filter: blur(7px);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      transition: 400ms ease;
+    }
+
+    .page-header .card:hover {
+      background-color: rgba(255, 255, 255, 1);
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 1);
+    }
+
+    .btn-create {
+      background-color: rgba(0, 0, 255, 0.884);
+      color: white;
+    }
+
+    .btn-create:hover {
+      background-color: rgba(0, 0, 255, 1);
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+<main class="main-content mt-0">
+  <section>
+    <div class="page-header">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xl-5 col-lg-6 col-md-8">
+            <div class="card card-plain">
+              <div class="card-header pb-0 text-left bg-transparent">
+                <h3 class="font-weight-bolder text-info text-gradient text-center">Create Account</h3>
+                <p class="mb-0 text-primary text-center">Enter your details to create an account</p>
+              </div>
+
+              <div class="card-body">
+                <form role="form">
+                  <div class="mb-3">
+                    <input type="text" class="form-control" placeholder="First Name" aria-label="First Name" required>
+                  </div>
+                  <div class="mb-3">
+                    <input type="text" class="form-control" placeholder="Last Name" aria-label="Last Name" required>
+                  </div>
+                  <div class="mb-3">
+                    <input type="email" class="form-control" placeholder="Email" aria-label="Email" required>
+                  </div>
+                  <div class="mb-3">
+                    <input type="password" class="form-control" placeholder="Password" aria-label="Password" required>
+                  </div>
+                  <div class="mb-3">
+                    <input type="password" class="form-control" placeholder="Confirm Password" aria-label="Confirm Password" required>
+                  </div>
+
+                  <label>Role</label>
+                  <div class="mb-3">
+                    <select class="form-select" required>
+                      <option value="" selected disabled>Select role</option>
+                      <option value="kitchen-staff">Kitchen-staff member</option>
+                      <option value="waiter">Waiter</option>
+                      <option value="manager">Manager</option>
+                    </select>
+                  </div>
+
+                  <div class="text-center">
+                    <button type="submit" class="btn btn-create w-100 mt-4 mb-3">Create account</button>
+                  </div>
+                </form>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+
+</html>
